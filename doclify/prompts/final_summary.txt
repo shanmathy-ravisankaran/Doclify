@@ -14,7 +14,7 @@ Generate a minimal README containing only: title (as a plain text placeholder), 
 <project>
 Project Name: {project_name}
 [DESCRIBE YOUR PROJECT HERE — paste your tech stack, what it does, who it's for, current stage, API keys needed, and any other relevant details]
-</project>
+</project> 
 
 ---
 
