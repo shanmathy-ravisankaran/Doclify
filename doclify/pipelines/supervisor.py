@@ -22,7 +22,16 @@ def cli():
     """
     pass
 
-
+@cli.command()
+def init():
+    """
+    Initialize a new Doclify project and create doclify.yaml.
+    
+    This command scans your current directory (respecting your .gitignore), creates a local
+    caching folder (.doclify/), and generates a doclify.yaml configuration file 
+    which you can manually edit to include or exclude specific files.
+    """
+    init_project()
 
 @cli.group(name="set")
 def set_group():
